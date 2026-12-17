@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-17T05:26:12.882Z",
+  "updatedAt": "2026-12-17T17:50:40.218Z",
   "source": "mempool.space",
-  "usdPrice": 45053,
+  "usdPrice": 46131,
   "addresses": [
     {
       "address": "bc1qq85v2c926eg6pgxhwp6q7lf6cnsz80qs3fcu9r",
@@ -625,19 +625,6 @@
       "confirmed": true,
       "blockHeight": 968586,
       "blockTime": 1790369862
-    },
-    {
-      "txid": "6fdf02dbc2e52698bc381b2f586308264f0713fdcf540b772ceae8fb0eeba1fe",
-      "fromAddress": "bc1qgtq8elrj43wjrcgw98zy9gew928tcd3j3v72af",
-      "fromLabel": "Hop 1 from Wave 4 hop peel",
-      "amountBtc": 4.1,
-      "destinations": [
-        "bc1qd3rsn58mxnqfxufd4fz8znx3mlxxu4dcsy4hz4"
-      ],
-      "hop": 1,
-      "confirmed": true,
-      "blockHeight": 968559,
-      "blockTime": 1790347684
     },
     {
       "txid": "1604ffc633a5003f6dde120378e158f36d06599bf0cc6a24494a508430cae753",
