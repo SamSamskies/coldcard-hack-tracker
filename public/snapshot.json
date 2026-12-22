@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-22T06:16:13.577Z",
+  "updatedAt": "2026-12-22T19:01:07.246Z",
   "source": "mempool.space",
-  "usdPrice": 44797,
+  "usdPrice": 45173,
   "addresses": [
     {
       "address": "bc1qq85v2c926eg6pgxhwp6q7lf6cnsz80qs3fcu9r",
@@ -695,6 +695,19 @@
     },
     {
       "txid": "c6add187b87532a2fe4897e043c2bec8e62227a47b683c5ea868451bc9a8d26f",
+      "fromAddress": "bc1qajca7effwcxgpdf4aagh3h3fz634fnk93ar7c00hvghs3lrgk4tqd23qsa",
+      "fromLabel": "Wave 3 vault 5",
+      "amountBtc": 6.88509195,
+      "destinations": [
+        "bc1p7xunc8vxs9g3z3kv7yqkjsza9aephe5m73ynwdqg78m9kj0va3qq6akw44"
+      ],
+      "hop": 0,
+      "confirmed": true,
+      "blockHeight": 965850,
+      "blockTime": 1788737928
+    },
+    {
+      "txid": "c6add187b87532a2fe4897e043c2bec8e62227a47b683c5ea868451bc9a8d26f",
       "fromAddress": "bc1q5lxd8nwhptgt59n46a33udsjp2ghjw3n2kerpguvwqzah8deg5ls4rf2sl",
       "fromLabel": "Wave 3 vault 6 (Galaxy open co-spend)",
       "amountBtc": 6.34184638,
@@ -724,19 +737,6 @@
       "fromAddress": "bc1qtsp50w4uru6t2mhmctvapfdy23g75r08werm7qmgzuedm4jsaztspf73yt",
       "fromLabel": "Wave 3 vault 8",
       "amountBtc": 4.53878769,
-      "destinations": [
-        "bc1p7xunc8vxs9g3z3kv7yqkjsza9aephe5m73ynwdqg78m9kj0va3qq6akw44"
-      ],
-      "hop": 0,
-      "confirmed": true,
-      "blockHeight": 965850,
-      "blockTime": 1788737928
-    },
-    {
-      "txid": "c6add187b87532a2fe4897e043c2bec8e62227a47b683c5ea868451bc9a8d26f",
-      "fromAddress": "bc1qmqc0vur7v0xcnvq2pzm2kxlmvw6twhlxtsvd8jgudjdwnud6juusx4nlwt",
-      "fromLabel": "Wave 3 vault 9",
-      "amountBtc": 4.14175791,
       "destinations": [
         "bc1p7xunc8vxs9g3z3kv7yqkjsza9aephe5m73ynwdqg78m9kj0va3qq6akw44"
       ],
@@ -1074,6 +1074,19 @@
       "confirmed": true,
       "blockHeight": 961065,
       "blockTime": 1785873400
+    },
+    {
+      "txid": "f02164a928da943385b1f1a93ec404d2bba6c381e96dc99e0298c188650db281",
+      "fromAddress": "35dHFzKHn4WCnr3XJj1YErXJ44xPX4wNxH",
+      "fromLabel": "Wave 4 park",
+      "amountBtc": 2.17767618,
+      "destinations": [
+        "334iKwmhLKzJFoijrcQwcBFfFth7QjJ6gB"
+      ],
+      "hop": 0,
+      "confirmed": true,
+      "blockHeight": 961064,
+      "blockTime": 1785873200
     },
     {
       "txid": "f02164a928da943385b1f1a93ec404d2bba6c381e96dc99e0298c188650db281",
