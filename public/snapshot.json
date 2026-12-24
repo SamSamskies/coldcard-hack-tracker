@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T05:40:48.309Z",
+  "updatedAt": "2026-12-24T18:34:19.720Z",
   "source": "mempool.space",
-  "usdPrice": 47323,
+  "usdPrice": 48837,
   "addresses": [
     {
       "address": "bc1qq85v2c926eg6pgxhwp6q7lf6cnsz80qs3fcu9r",
@@ -559,6 +559,20 @@
       "blockTime": 1793644234
     },
     {
+      "txid": "3bb21cea6809ac3d280ba44f741225314f7b7ab842460af7d19c7766c68d5680",
+      "fromAddress": "3DjaBJBUcC5daUwFy9Er2UYV9fysqYsKrB",
+      "fromLabel": "Hop 1 from Wave 4 hop peel",
+      "amountBtc": 0.49999288,
+      "destinations": [
+        "bc1qgtq8elrj43wjrcgw98zy9gew928tcd3j3v72af",
+        "3FPqQCqSvfHSwS9Wtbbup13WMEWyeFq4Wm"
+      ],
+      "hop": 1,
+      "confirmed": true,
+      "blockHeight": 973456,
+      "blockTime": 1793135143
+    },
+    {
       "txid": "1d2cda22876c6a820e491f6af86f9b28b7c11caffa64547790feb1c849f3da56",
       "fromAddress": "3EkYzYXTwFoDrz5Ei7pn1cV4FbUVSXDWeF",
       "fromLabel": "Hop 1 from Wave 4 park",
@@ -736,19 +750,6 @@
       "fromAddress": "bc1qtsp50w4uru6t2mhmctvapfdy23g75r08werm7qmgzuedm4jsaztspf73yt",
       "fromLabel": "Wave 3 vault 8",
       "amountBtc": 4.53878769,
-      "destinations": [
-        "bc1p7xunc8vxs9g3z3kv7yqkjsza9aephe5m73ynwdqg78m9kj0va3qq6akw44"
-      ],
-      "hop": 0,
-      "confirmed": true,
-      "blockHeight": 965850,
-      "blockTime": 1788737928
-    },
-    {
-      "txid": "c6add187b87532a2fe4897e043c2bec8e62227a47b683c5ea868451bc9a8d26f",
-      "fromAddress": "bc1qmqc0vur7v0xcnvq2pzm2kxlmvw6twhlxtsvd8jgudjdwnud6juusx4nlwt",
-      "fromLabel": "Wave 3 vault 9",
-      "amountBtc": 4.14175791,
       "destinations": [
         "bc1p7xunc8vxs9g3z3kv7yqkjsza9aephe5m73ynwdqg78m9kj0va3qq6akw44"
       ],
@@ -1339,19 +1340,6 @@
         "bc1qvrpckutek504fr8jv06hljxfslpw4cwf60cddc"
       ],
       "hop": 0,
-      "confirmed": true,
-      "blockHeight": 960658,
-      "blockTime": 1785638973
-    },
-    {
-      "txid": "135d4c2cb95a908572f15f450906e6068eafb98ea98b16a9ba999b1a652d4ce9",
-      "fromAddress": "bc1qvrpckutek504fr8jv06hljxfslpw4cwf60cddc",
-      "fromLabel": "Hop 1 from Aug 1 hop vault",
-      "amountBtc": 0.241352,
-      "destinations": [
-        "36c8aprKMXmf4bGEnKCGvJwKKqAZQbQW35"
-      ],
-      "hop": 1,
       "confirmed": true,
       "blockHeight": 960658,
       "blockTime": 1785638973
