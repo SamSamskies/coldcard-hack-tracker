@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T17:34:08.643Z",
+  "updatedAt": "2026-12-27T05:13:40.015Z",
   "source": "mempool.space",
-  "usdPrice": 49388,
+  "usdPrice": 49176,
   "addresses": [
     {
       "address": "bc1qq85v2c926eg6pgxhwp6q7lf6cnsz80qs3fcu9r",
@@ -559,20 +559,6 @@
       "blockTime": 1793644234
     },
     {
-      "txid": "3bb21cea6809ac3d280ba44f741225314f7b7ab842460af7d19c7766c68d5680",
-      "fromAddress": "3DjaBJBUcC5daUwFy9Er2UYV9fysqYsKrB",
-      "fromLabel": "Hop 1 from Wave 4 hop peel",
-      "amountBtc": 0.49999288,
-      "destinations": [
-        "bc1qgtq8elrj43wjrcgw98zy9gew928tcd3j3v72af",
-        "3FPqQCqSvfHSwS9Wtbbup13WMEWyeFq4Wm"
-      ],
-      "hop": 1,
-      "confirmed": true,
-      "blockHeight": 973456,
-      "blockTime": 1793135143
-    },
-    {
       "txid": "1d2cda22876c6a820e491f6af86f9b28b7c11caffa64547790feb1c849f3da56",
       "fromAddress": "3EkYzYXTwFoDrz5Ei7pn1cV4FbUVSXDWeF",
       "fromLabel": "Hop 1 from Wave 4 park",
@@ -863,6 +849,19 @@
       "confirmed": true,
       "blockHeight": 965221,
       "blockTime": 1788381787
+    },
+    {
+      "txid": "90be5ee18bd47c810f1ee76d771270e411244ef7f5eed0da5c767c0fa396fcc2",
+      "fromAddress": "bc1qn3uy9j26m79vghed2uddr89l344xa5efnn4d0rxhz4q3xxlyxryqq595ld",
+      "fromLabel": "Wave 3 vault 1",
+      "amountBtc": 20.49703196,
+      "destinations": [
+        "bc1qt8rrtnxlszm7rcdjpeepzk076jd5hevakqerzjyxpk8u3p6dfh2q92ua36"
+      ],
+      "hop": 0,
+      "confirmed": true,
+      "blockHeight": 965217,
+      "blockTime": 1788379255
     },
     {
       "txid": "503ef8276d88aeb1f501651ba10a560413566863351d8dfdca57b5cf21ccf4c0",
